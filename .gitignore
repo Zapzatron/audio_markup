@@ -1,0 +1,10 @@
+.idea/
+.venv/
+__pycache__/
+*__pycache__*
+
+local
+
+/audio/
+audio_dataset.parquet
+
